@@ -1,5 +1,5 @@
 ---
-name: relationship-prosecutor
+name: ExFilter
 description: |
   关系检察官（Relationship Prosecutor）— 中文聊天记录毒性模式分析系统。
   基于心理学（Dark Triad/依恋理论/Gaslighting/Love Bombing/间歇性强化）
